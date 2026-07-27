@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: GFT
+
+  datasource:
+    url: jdbc:h2:mem:ecommerce-db
+    driver-class-name: org.h2.Driver
+
+  h2:
+    console:
+      enabled: true
+
+  jpa:
+    defer-datasource-initialization: true
+    hibernate:
+      ddl-auto: create-drop

@@ -1,0 +1,433 @@
+{
+  "info": {
+    "_postman_id": "8c99b81d-f5e9-4e1c-a101-1d8f2f7a08a1",
+    "name": "GFT Ecommerce - Price Rule API",
+    "description": "Coleccion para probar el endpoint de precios aplicables del proyecto GFT.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Price Rule",
+      "item": [
+        {
+          "name": "Test 1",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "pm.test(\"Status 200\", function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});",
+                  "",
+                  "pm.test(\"Precio esperado 35.50\", function () {",
+                  "    const response = pm.response.json();",
+                  "    pm.expect(response.productId).to.eql(35455);",
+                  "    pm.expect(response.brandId).to.eql(1);",
+                  "    pm.expect(Number(response.price)).to.eql(35.5);",
+                  "});"
+                ],
+                "type": "text/javascript"
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/Ecommerce/PriceRule/price?brandId=1&productId=35455&applicationDate=2020-06-14T10:00:00",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "Ecommerce",
+                "PriceRule",
+                "price"
+              ],
+              "query": [
+                {
+                  "key": "brandId",
+                  "value": "1"
+                },
+                {
+                  "key": "productId",
+                  "value": "35455"
+                },
+                {
+                  "key": "applicationDate",
+                  "value": "2020-06-14T10:00:00"
+                }
+              ]
+            }
+          },
+          "response": [
+
+          ]
+        },
+        {
+          "name": "Test 2",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "pm.test(\"Status 200\", function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});",
+                  "",
+                  "pm.test(\"Precio esperado 25.45\", function () {",
+                  "    const response = pm.response.json();",
+                  "    pm.expect(response.productId).to.eql(35455);",
+                  "    pm.expect(response.brandId).to.eql(1);",
+                  "    pm.expect(Number(response.price)).to.eql(25.45);",
+                  "});"
+                ],
+                "type": "text/javascript"
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/Ecommerce/PriceRule/price?brandId=1&productId=35455&applicationDate=2020-06-14T16:00:00",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "Ecommerce",
+                "PriceRule",
+                "price"
+              ],
+              "query": [
+                {
+                  "key": "brandId",
+                  "value": "1"
+                },
+                {
+                  "key": "productId",
+                  "value": "35455"
+                },
+                {
+                  "key": "applicationDate",
+                  "value": "2020-06-14T16:00:00"
+                }
+              ]
+            }
+          },
+          "response": [
+
+          ]
+        },
+        {
+          "name": "Test 3",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "pm.test(\"Status 200\", function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});",
+                  "",
+                  "pm.test(\"Precio esperado 35.50\", function () {",
+                  "    const response = pm.response.json();",
+                  "    pm.expect(response.productId).to.eql(35455);",
+                  "    pm.expect(response.brandId).to.eql(1);",
+                  "    pm.expect(Number(response.price)).to.eql(35.5);",
+                  "});"
+                ],
+                "type": "text/javascript"
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/Ecommerce/PriceRule/price?brandId=1&productId=35455&applicationDate=2020-06-14T21:00:00",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "Ecommerce",
+                "PriceRule",
+                "price"
+              ],
+              "query": [
+                {
+                  "key": "brandId",
+                  "value": "1"
+                },
+                {
+                  "key": "productId",
+                  "value": "35455"
+                },
+                {
+                  "key": "applicationDate",
+                  "value": "2020-06-14T21:00:00"
+                }
+              ]
+            }
+          },
+          "response": [
+
+          ]
+        },
+        {
+          "name": "Test 4",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "pm.test(\"Status 200\", function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});",
+                  "",
+                  "pm.test(\"Precio esperado 30.50\", function () {",
+                  "    const response = pm.response.json();",
+                  "    pm.expect(response.productId).to.eql(35455);",
+                  "    pm.expect(response.brandId).to.eql(1);",
+                  "    pm.expect(Number(response.price)).to.eql(30.5);",
+                  "});"
+                ],
+                "type": "text/javascript"
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/Ecommerce/PriceRule/price?brandId=1&productId=35455&applicationDate=2020-06-15T10:00:00",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "Ecommerce",
+                "PriceRule",
+                "price"
+              ],
+              "query": [
+                {
+                  "key": "brandId",
+                  "value": "1"
+                },
+                {
+                  "key": "productId",
+                  "value": "35455"
+                },
+                {
+                  "key": "applicationDate",
+                  "value": "2020-06-15T10:00:00"
+                }
+              ]
+            }
+          },
+          "response": [
+
+          ]
+        },
+        {
+          "name": "Test 5",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "pm.test(\"Status 200\", function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});",
+                  "",
+                  "pm.test(\"Precio esperado 38.95\", function () {",
+                  "    const response = pm.response.json();",
+                  "    pm.expect(response.productId).to.eql(35455);",
+                  "    pm.expect(response.brandId).to.eql(1);",
+                  "    pm.expect(Number(response.price)).to.eql(38.95);",
+                  "});"
+                ],
+                "type": "text/javascript"
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/Ecommerce/PriceRule/price?brandId=1&productId=35455&applicationDate=2020-06-16T21:00:00",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "Ecommerce",
+                "PriceRule",
+                "price"
+              ],
+              "query": [
+                {
+                  "key": "brandId",
+                  "value": "1"
+                },
+                {
+                  "key": "productId",
+                  "value": "35455"
+                },
+                {
+                  "key": "applicationDate",
+                  "value": "2020-06-16T21:00:00"
+                }
+              ]
+            }
+          },
+          "response": [
+
+          ]
+        },
+        {
+          "name": "Empty",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "pm.test(\"Status 404\", function () {",
+                  "    pm.response.to.have.status(404);",
+                  "});",
+                  "",
+                  "pm.test(\"Body 404\", function () {",
+                  "    pm.response.to.be.json;",
+                  "    const body = pm.response.json();",
+                  "    pm.expect(body).to.deep.equal({ message: \"No se encontró un precio aplicable\" });",
+                  "});"
+                ],
+                "type": "text/javascript"
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/Ecommerce/PriceRule/price?brandId=1&productId=99999&applicationDate=2020-06-14T16:00:00",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "Ecommerce",
+                "PriceRule",
+                "price"
+              ],
+              "query": [
+                {
+                  "key": "brandId",
+                  "value": "1"
+                },
+                {
+                  "key": "productId",
+                  "value": "99999"
+                },
+                {
+                  "key": "applicationDate",
+                  "value": "2020-06-14T16:00:00"
+                }
+              ]
+            }
+          },
+          "response": [
+
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Utilidades",
+      "item": [
+        {
+          "name": "Swagger UI",
+          "request": {
+            "method": "GET",
+            "header": [
+
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/swagger-ui/index.html",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "swagger-ui",
+                "index.html"
+              ]
+            }
+          },
+          "response": [
+
+          ]
+        },
+        {
+          "name": "OpenAPI JSON",
+          "request": {
+            "method": "GET",
+            "header": [
+
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/v3/api-docs",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "v3",
+                "api-docs"
+              ]
+            }
+          },
+          "response": [
+
+          ]
+        },
+        {
+          "name": "H2 Console",
+          "request": {
+            "method": "GET",
+            "header": [
+
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/h2-console",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "h2-console"
+              ]
+            }
+          },
+          "response": [
+
+          ]
+        }
+      ]
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8080",
+      "type": "string"
+    }
+  ]
+}
